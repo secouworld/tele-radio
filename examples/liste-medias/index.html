@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Liste locale pour organiser ses programmes TV, radios et podcasts.">
+    <title>Ma liste Télé & Radio</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main>
+      <header>
+        <p class="eyebrow">Outil local · gratuit · sans compte</p>
+        <h1>Ma liste Télé & Radio</h1>
+        <p>Gardez une liste personnelle de programmes et d’épisodes à consulter. Aucun flux audio ou vidéo n’est fourni ni lu ici.</p>
+      </header>
+
+      <section class="panel" aria-labelledby="add-heading">
+        <h2 id="add-heading">Ajouter à ma liste</h2>
+        <form id="media-form">
+          <label>Type
+            <select name="type" required>
+              <option value="Télévision">Télévision</option>
+              <option value="Radio">Radio</option>
+              <option value="Podcast">Podcast</option>
+            </select>
+          </label>
+          <label>Titre
+            <input name="title" maxlength="160" autocomplete="off" required>
+          </label>
+          <label>Statut
+            <select name="status">
+              <option>À consulter</option>
+              <option>En cours</option>
+              <option>Terminé</option>
+            </select>
+          </label>
+          <label class="wide">Lien de la source (facultatif, HTTPS uniquement)
+            <input name="source" type="url" inputmode="url" autocomplete="url" placeholder="https://…">
+          </label>
+          <label class="wide">Note personnelle (facultatif)
+            <input name="notes" maxlength="240" autocomplete="off">
+          </label>
+          <button type="submit">Ajouter</button>
+        </form>
+      </section>
+
+      <section class="panel" aria-labelledby="list-heading">
+        <div class="section-heading">
+          <h2 id="list-heading">Ma liste</h2>
+          <button id="export-csv" class="secondary" type="button" disabled>Exporter en CSV</button>
+        </div>
+        <label class="search-label">Filtrer la liste
+          <input id="search" type="search" autocomplete="off">
+        </label>
+        <p id="status" role="status" aria-live="polite"></p>
+        <ul id="media-list" class="media-list"></ul>
+      </section>
+
+      <footer>
+        <p>La liste reste en mémoire et disparaît à la fermeture ou à l’actualisation. Les liens ne sont ouverts qu’après action. Vérifiez la source, ses conditions et vos droits d’accès; aucun téléchargement, service payant ou abonnement n’est requis par cet outil.</p>
+      </footer>
+    </main>
+    <script src="../../src/media-list.js"></script>
+    <script src="../../src/app.js"></script>
+  </body>
+</html>

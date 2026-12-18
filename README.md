@@ -4,47 +4,18 @@
 📁 **Secteur :** Nouvelles catégories consolidées — Télé & Radio  
 🔗 **Lien :** https://github.com/secouworld/tele-radio
 
-## Description
-Application à concevoir pour consulter programmes télévisés, radios et podcasts.
+## Liste personnelle hors ligne
 
-## Domaines / Métiers / Consoles concernés
-- Télévision
-- chaînes
-- radios et podcasts
+`examples/liste-medias/` organise une liste de programmes TV, émissions radio et podcasts saisis manuellement. Elle permet le filtrage accent-insensible, le changement de statut, l’ouverture explicite d’une URL HTTPS fournie par l’utilisateur et l’export CSV.
 
-## Fonctionnalités prévues
-- Grilles de programmation
-- recherche
-- favoris
+Ouvrir `examples/liste-medias/index.html` directement ou lancer `python src/main.py` depuis la racine, puis visiter `http://127.0.0.1:8000/examples/liste-medias/`. Pour changer le port : `python src/main.py --port 8080`. Le serveur reste lié à `127.0.0.1`.
 
-## Structure du dépôt
-- `docs/` : documentation associée
-- `src/` : squelette du code principal (Logiciel)
-- `scripts/` : squelette utilitaire (Utilitaires)
-- `assets/` : emplacement de ressources (Autre)
+La liste est temporaire et disparaît à la fermeture ou à l’actualisation. Aucun flux audio/vidéo, programme, téléchargement, abonnement ou compte n’est fourni. Vérifier les conditions et droits des sources indépendamment.
 
-## Statut
-🚧 Squelette prévu — fonctionnalités non implémentées. Synchronisé avec GITHUB_PROJECTS_SYNC.md.
+## Ressources
 
-## Classement et suivi
+- [`RESSOURCES.md`](RESSOURCES.md) : XMLTV et AzuraCast, avec précisions sur les limites de droits.
+- [`docs/GUIDE-LISTE-MEDIAS.md`](docs/GUIDE-LISTE-MEDIAS.md) : démarrage, vie privée et sources.
+- [`tests/media-list.test.cjs`](tests/media-list.test.cjs) : validation, recherche et export.
 
-- **Catégorie :** Logiciel
-- **Secteur :** Nouvelles catégories consolidées — Télé & Radio
-- **Lien :** https://github.com/secouworld/tele-radio
-- **Description :** Application à concevoir pour consulter programmes télévisés, radios et podcasts.
-
-## Fonctionnalités prévues
-
-- Grilles de programmation- recherche- favoris
-
-## Structure
-
-- `docs/` : documentation du projet
-- `src/` : squelette logiciel prévu, le cas échéant
-- `scripts/` : squelette utilitaire prévu, le cas échéant
-- `assets/` : emplacement de ressources à ajouter, le cas échéant
-
-## Statut
-
-Squelette de démarrage uniquement; les fonctionnalités listées sont prévues et ne sont pas déclarées comme implémentées.
 Suivi central : https://github.com/secouworld/github-sync/blob/main/GITHUB_PROJECTS_SYNC.md

@@ -1,14 +1,10 @@
 # Nouvelles catégories consolidées — Télé & Radio
 
-Application à concevoir pour consulter programmes télévisés, radios et podcasts.
-
 **Catégorie :** Logiciel  
-**Couverture :** Télévision, chaînes, radios et podcasts
+**Couverture :** Organisation personnelle des programmes TV, radios et podcasts
 
-## Pistes prévues
+## Outil disponible
 
-- Grilles de programmation
-- recherche
-- favoris
+- `examples/liste-medias/` : liste locale, recherche accent-insensible, statuts et export CSV.
 
-Ce dépôt contient un squelette de démarrage. Les pistes ci-dessus ne sont pas des fonctionnalités implémentées.
+Il n’y a ni grille de programmes, ni audio/vidéo, ni intégration de flux ou de service externe. Les liens sont saisis par l’utilisateur, limités à HTTPS et ouverts après clic. Les conditions des sources restent à vérifier séparément.
